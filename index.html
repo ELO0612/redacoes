@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio de Redações</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    
+    <header class="navbar">
+        <h1 class="logo">PORTFÓLIO DE REDAÇÕES</h1>
+    </header>
+
+    
+    <section class="hero">
+        <div class="bg-overlay"></div>
+        <img class="bg-img" src="fundo.jpeg" alt="Fundo">
+        <div class="hero-text">
+            <h2>PORTFÓLIO DE<br>REDAÇÕES</h2>
+            <p class="sub">Bem-vindo(a) ao meu projeto de redações</p>
+            <p class="desc">
+                Explore minha coleção de textos produzidos durante minha jornada acadêmica.
+            </p>
+            <a href="#cards" class="btn-hero">Ver Redações</a>
+        </div>
+    </section>
+
+    
+    <section class="cards" id="cards">
+    
+        <div class="card"><h3>Redação 1</h3><button onclick="abrirModal(1)">Ler redação</button></div>
+        <div class="card"><h3>Redação 2</h3><button onclick="abrirModal(2)">Ler redação</button></div>
+        <div class="card"><h3>Redação 3</h3><button onclick="abrirModal(3)">Ler redação</button></div>
+        <div class="card"><h3>Redação 4</h3><button onclick="abrirModal(4)">Ler redação</button></div>
+        <div class="card"><h3>Redação 5</h3><button onclick="abrirModal(5)">Ler redação</button></div>
+        <div class="card"><h3>Redação 6</h3><button onclick="abrirModal(6)">Ler redação</button></div>
+        <div class="card"><h3>Redação 7</h3><button onclick="abrirModal(7)">Ler redação</button></div>
+        <div class="card"><h3>Redação 8</h3><button onclick="abrirModal(8)">Ler redação</button></div>
+        <div class="card"><h3>Redação 9</h3><button onclick="abrirModal(9)">Ler redação</button></div>
+        <div class="card"><h3>Redação 10</h3><button onclick="abrirModal(10)">Ler redação</button></div>
+        <div class="card"><h3>Redação 11</h3><button onclick="abrirModal(11)">Ler redação</button></div>
+        <div class="card"><h3>Redação 12</h3><button onclick="abrirModal(12)">Ler redação</button></div>
+        <div class="card"><h3>Redação 13</h3><button onclick="abrirModal(13)">Ler redação</button></div>
+        <div class="card"><h3>Redação 14</h3><button onclick="abrirModal(14)">Ler redação</button></div>
+    </section>
+
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharModal()">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-texto" class="texto-redacao"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
